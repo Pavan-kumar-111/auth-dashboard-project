@@ -1,0 +1,5 @@
+[build]
+builder = "nixpacks"
+
+[environments.production]
+PORT = "5000"
